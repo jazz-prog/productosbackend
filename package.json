@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "nodemon src/index.js",
     "setup": "node src/libs/initialSetup.js",
+    "seed": "node src/libs/seedProducts.js",
     "start": "node src/index.js"
   },
   "keywords": [],
